@@ -1,0 +1,94 @@
+Nice 👍
+Continuing with **Practical – 12**, same **lab-record format**.
+
+---
+
+## **Practical – 12**
+
+### **Program Title**
+
+**Print All Prime Numbers from 1 to N**
+
+---
+
+### **Aim (1–2 lines)**
+
+To write a Java program to print all prime numbers between 1 and a given number.
+
+---
+
+### **Procedure / Algorithm (10 Steps)**
+
+1. Start the program.
+2. Declare an integer variable `n`.
+3. Read the value of `n` from the user.
+4. Initialize a loop from `num = 2` to `n`.
+5. For each number, initialize a counter variable `count = 0`.
+6. Use an inner loop from `i = 1` to `num`.
+7. If `num` is divisible by `i`, increment `count`.
+8. After checking all divisors, test if `count` equals 2.
+9. If true, print the number as a prime number.
+10. Repeat until all numbers are checked and stop the program.
+
+---
+
+### **Program Code**
+
+#### **(i) Java Program without using OOPS concept**
+
+```java id="v9f7cd"
+import java.util.Scanner;
+
+public class PrimeNumbers {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the value of n: ");
+        int n = sc.nextInt();
+
+        for (int num = 2; num <= n; num++) {
+            int count = 0;
+            for (int i = 1; i <= num; i++) {
+                if (num % i == 0) {
+                    count++;
+                }
+            }
+            if (count == 2) {
+                System.out.println(num);
+            }
+        }
+    }
+}
+```
+
+---
+
+#### **(ii) Java Program using OOPS concept**
+
+```java id="q2ks8w"
+class PrimeCheck {
+
+    void printPrimes(int n) {
+        for (int num = 2; num <= n; num++) {
+            int count = 0;
+            for (int i = 1; i <= num; i++) {
+                if (num % i == 0) {
+                    count++;
+                }
+            }
+            if (count == 2) {
+                System.out.println(num);
+            }
+        }
+    }
+
+    public static void main(String[] args) {
+        PrimeCheck obj = new PrimeCheck();
+        obj.printPrimes(50);
+    }
+}
+```
+
+---
+
+Say **“Next”**
+➡️ I’ll continue with **Practical – 13 (Sum of even and odd numbers in an array)** in the **same format** 📘✨

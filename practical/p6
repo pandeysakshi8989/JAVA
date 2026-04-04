@@ -1,0 +1,87 @@
+Great 👍
+Continuing with **Practical – 6** in the same **exam/lab record format**.
+
+---
+
+## **Practical – 6**
+
+### **Program Title**
+
+**Reverse a Number**
+
+---
+
+### **Aim (1–2 lines)**
+
+To write a Java program to reverse the digits of a given integer.
+
+---
+
+### **Procedure / Algorithm (10 Steps)**
+
+1. Start the program.
+2. Declare integer variables `num` and `rev` (initialize `rev = 0`).
+3. Read the number `num` from the user.
+4. Use a loop until `num` becomes 0.
+5. Inside the loop, find the last digit using `digit = num % 10`.
+6. Update the reversed number using `rev = rev * 10 + digit`.
+7. Remove the last digit from `num` using `num = num / 10`.
+8. Repeat the loop until all digits are processed.
+9. Print the reversed number stored in `rev`.
+10. Stop the program.
+
+---
+
+### **Program Code**
+
+#### **(i) Java Program without using OOPS concept**
+
+```java id="rkz7vx"
+import java.util.Scanner;
+
+public class ReverseNumber {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+        int rev = 0;
+
+        while (num != 0) {
+            int digit = num % 10;
+            rev = rev * 10 + digit;
+            num = num / 10;
+        }
+
+        System.out.println("Reversed Number: " + rev);
+    }
+}
+```
+
+---
+
+#### **(ii) Java Program using OOPS concept**
+
+```java id="wz9mtd"
+class ReverseNum {
+
+    void reverse(int num) {
+        int rev = 0;
+        while (num != 0) {
+            int digit = num % 10;
+            rev = rev * 10 + digit;
+            num = num / 10;
+        }
+        System.out.println("Reversed Number: " + rev);
+    }
+
+    public static void main(String[] args) {
+        ReverseNum obj = new ReverseNum();
+        obj.reverse(12345);
+    }
+}
+```
+
+---
+
+Say **“Next”**
+➡️ We’ll continue with **Practical – 7 (Half-pyramid pattern)** in the **same format**.

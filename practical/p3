@@ -1,0 +1,74 @@
+/*
+Practical – 3
+Program Title
+
+Check Whether the Middle Digit of a 3-Digit Number is Divisible by 3
+
+Aim (1–2 lines)
+
+To write a Java program to check whether the middle digit of a given three-digit number is divisible by 3.
+
+Procedure / Algorithm (10 Steps)
+
+Start the program.
+
+Declare an integer variable num to store the three-digit number.
+
+Read the value of num from the user.
+
+Divide the number by 10 to remove the last digit.
+
+Find the middle digit by taking modulus 10 of the result.
+
+Store the middle digit in a variable.
+
+Check whether the middle digit is divisible by 3.
+
+If divisible, display “Middle digit is divisible by 3”.
+
+Otherwise, display “Middle digit is not divisible by 3”.
+
+Stop the program.
+*/
+
+/*
+import java.util.Scanner;
+
+public class MiddleDigit {
+    public static void main(String[] args) {
+        int num, middle;
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a three-digit number: ");
+        num = sc.nextInt();
+
+        middle = (num / 10) % 10;
+
+        if (middle % 3 == 0) {
+            System.out.println("Middle digit is divisible by 3");
+        } else {
+            System.out.println("Middle digit is not divisible by 3");
+        }
+    }
+}
+*/
+
+/*
+class MiddleDigitCheck {
+
+    void checkMiddleDigit(int num) {
+        int middle = (num / 10) % 10;
+
+        if (middle % 3 == 0) {
+            System.out.println("Middle digit is divisible by 3");
+        } else {
+            System.out.println("Middle digit is not divisible by 3");
+        }
+    }
+
+    public static void main(String[] args) {
+        MiddleDigitCheck obj = new MiddleDigitCheck();
+        obj.checkMiddleDigit(345);
+    }
+}
+*/

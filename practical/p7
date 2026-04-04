@@ -1,0 +1,84 @@
+Nice 👍
+Continuing with **Practical – 7**, same **clean lab-record format**.
+
+---
+
+## **Practical – 7**
+
+### **Program Title**
+
+**Print Half Pyramid Pattern of Stars**
+
+---
+
+### **Aim (1–2 lines)**
+
+To write a Java program to print a half-pyramid pattern of stars based on the number of rows.
+
+---
+
+### **Procedure / Algorithm (10 Steps)**
+
+1. Start the program.
+2. Declare an integer variable `rows`.
+3. Read the number of rows from the user.
+4. Initialize an outer loop from `i = 1` to `rows`.
+5. Inside the outer loop, initialize an inner loop from `j = 1` to `i`.
+6. Print a star (`*`) inside the inner loop.
+7. After inner loop completion, move to the next line.
+8. Increment the outer loop counter.
+9. Repeat steps 5 to 8 until all rows are printed.
+10. Stop the program.
+
+---
+
+### **Program Code**
+
+#### **(i) Java Program without using OOPS concept**
+
+```java id="p8n4hs"
+import java.util.Scanner;
+
+public class HalfPyramid {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter number of rows: ");
+        int rows = sc.nextInt();
+
+        for (int i = 1; i <= rows; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+}
+```
+
+---
+
+#### **(ii) Java Program using OOPS concept**
+
+```java id="a9z0lu"
+class PyramidPattern {
+
+    void printPattern(int rows) {
+        for (int i = 1; i <= rows; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+
+    public static void main(String[] args) {
+        PyramidPattern obj = new PyramidPattern();
+        obj.printPattern(5);
+    }
+}
+```
+
+---
+
+Say **“Next”**
+➡️ I’ll continue with **Practical – 8 (Division by zero exception handling)** in the **same format** 📘✅

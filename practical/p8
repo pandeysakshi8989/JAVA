@@ -1,0 +1,81 @@
+Perfect 👍
+Continuing with **Practical – 8** in the **same lab-record format**.
+
+---
+
+## **Practical – 8**
+
+### **Program Title**
+
+**Handling Division by Zero Using Exception Handling**
+
+---
+
+### **Aim (1–2 lines)**
+
+To write a Java program to handle division by zero using exception handling.
+
+---
+
+### **Procedure / Algorithm (10 Steps)**
+
+1. Start the program.
+2. Declare two integer variables `a` and `b`.
+3. Assign a value to `a`.
+4. Assign zero to variable `b`.
+5. Place the division operation inside a `try` block.
+6. Perform division `a / b`.
+7. If division by zero occurs, an exception is generated.
+8. Catch the exception using `catch` block.
+9. Display an appropriate error message.
+10. Stop the program.
+
+---
+
+### **Program Code**
+
+#### **(i) Java Program without using OOPS concept**
+
+```java
+public class DivisionByZero {
+    public static void main(String[] args) {
+        int a = 10;
+        int b = 0;
+
+        try {
+            int result = a / b;
+            System.out.println("Result: " + result);
+        } catch (ArithmeticException e) {
+            System.out.println("Error: Division by zero is not allowed");
+        }
+    }
+}
+```
+
+---
+
+#### **(ii) Java Program using OOPS concept**
+
+```java
+class DivisionException {
+
+    void divide(int a, int b) {
+        try {
+            int result = a / b;
+            System.out.println("Result: " + result);
+        } catch (ArithmeticException e) {
+            System.out.println("Error: Division by zero is not allowed");
+        }
+    }
+
+    public static void main(String[] args) {
+        DivisionException obj = new DivisionException();
+        obj.divide(10, 0);
+    }
+}
+```
+
+---
+
+Say **“Next”**
+➡️ I’ll continue with **Practical – 9 (Special numbers between two limits)** in the **same format** 📘✨

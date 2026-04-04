@@ -1,0 +1,88 @@
+Nice 👍
+Continuing with **Practical – 14**, same **lab-record / exam-ready format**.
+
+---
+
+## **Practical – 14**
+
+### **Program Title**
+
+**Calculate Profit on Saturday**
+
+---
+
+### **Aim (1–2 lines)**
+
+To write a Java program to calculate the profit earned on Saturday based on cost price and selling price.
+
+---
+
+### **Procedure / Algorithm (10 Steps)**
+
+1. Start the program.
+2. Declare integer variables `costPrice` and `sellingPrice`.
+3. Read the cost price from the user.
+4. Read the selling price from the user.
+5. Compare selling price with cost price.
+6. If selling price is greater than cost price, calculate profit.
+7. Profit is calculated as `sellingPrice – costPrice`.
+8. Display the profit amount.
+9. If there is no profit, display appropriate message.
+10. Stop the program.
+
+---
+
+### **Program Code**
+
+#### **(i) Java Program without using OOPS concept**
+
+```java id="r9lm3k"
+import java.util.Scanner;
+
+public class ProfitCalculation {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter Cost Price: ");
+        int costPrice = sc.nextInt();
+
+        System.out.print("Enter Selling Price: ");
+        int sellingPrice = sc.nextInt();
+
+        if (sellingPrice > costPrice) {
+            int profit = sellingPrice - costPrice;
+            System.out.println("Profit = " + profit);
+        } else {
+            System.out.println("No Profit");
+        }
+    }
+}
+```
+
+---
+
+#### **(ii) Java Program using OOPS concept**
+
+```java id="mxt7h2"
+class ProfitCalculator {
+
+    void calculateProfit(int costPrice, int sellingPrice) {
+        if (sellingPrice > costPrice) {
+            int profit = sellingPrice - costPrice;
+            System.out.println("Profit = " + profit);
+        } else {
+            System.out.println("No Profit");
+        }
+    }
+
+    public static void main(String[] args) {
+        ProfitCalculator obj = new ProfitCalculator();
+        obj.calculateProfit(500, 650);
+    }
+}
+```
+
+---
+
+Say **“Next”**
+➡️ I’ll continue with **Practical – 15 (Collatz sequence till 1)** in the **same format** 📘✨

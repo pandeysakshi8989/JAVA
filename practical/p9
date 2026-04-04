@@ -1,0 +1,108 @@
+Great 👍
+Continuing with **Practical – 9**, same **lab-record / exam-ready format**.
+
+---
+
+## **Practical – 9**
+
+### **Program Title**
+
+**Find Special Numbers Between Two Limits**
+
+---
+
+### **Aim (1–2 lines)**
+
+To write a Java program to find all special numbers between two given limits.
+
+*(A number is said to be a special number if the sum of its digits is equal to the product of its digits.)*
+
+---
+
+### **Procedure / Algorithm (10 Steps)**
+
+1. Start the program.
+2. Declare integer variables `lower` and `upper` for the range.
+3. Read the lower and upper limits from the user.
+4. Initialize a loop from `lower` to `upper`.
+5. For each number, store it in a temporary variable.
+6. Initialize variables `sum = 0` and `product = 1`.
+7. Extract each digit using modulus operator (`% 10`).
+8. Add the digit to `sum` and multiply it with `product`.
+9. If `sum` is equal to `product`, print the number as a special number.
+10. Repeat until all numbers are checked and stop the program.
+
+---
+
+### **Program Code**
+
+#### **(i) Java Program without using OOPS concept**
+
+```java
+import java.util.Scanner;
+
+public class SpecialNumber {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int lower, upper;
+
+        System.out.print("Enter lower limit: ");
+        lower = sc.nextInt();
+        System.out.print("Enter upper limit: ");
+        upper = sc.nextInt();
+
+        for (int num = lower; num <= upper; num++) {
+            int temp = num;
+            int sum = 0, product = 1;
+
+            while (temp > 0) {
+                int digit = temp % 10;
+                sum += digit;
+                product *= digit;
+                temp /= 10;
+            }
+
+            if (sum == product) {
+                System.out.println(num + " is a Special Number");
+            }
+        }
+    }
+}
+```
+
+---
+
+#### **(ii) Java Program using OOPS concept**
+
+```java
+class SpecialNumberCheck {
+
+    void findSpecial(int lower, int upper) {
+        for (int num = lower; num <= upper; num++) {
+            int temp = num;
+            int sum = 0, product = 1;
+
+            while (temp > 0) {
+                int digit = temp % 10;
+                sum += digit;
+                product *= digit;
+                temp /= 10;
+            }
+
+            if (sum == product) {
+                System.out.println(num + " is a Special Number");
+            }
+        }
+    }
+
+    public static void main(String[] args) {
+        SpecialNumberCheck obj = new SpecialNumberCheck();
+        obj.findSpecial(10, 100);
+    }
+}
+```
+
+---
+
+Say **“Next”**
+➡️ I’ll continue with **Practical – 10 (Check if two arrays are same)** in the **same neat format** 📘✅

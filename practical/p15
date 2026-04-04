@@ -1,0 +1,93 @@
+Perfect 👍
+Here is the **next practical**, same **record-ready format**.
+
+---
+
+## **Practical – 15**
+
+### **Program Title**
+
+**Generate Collatz Sequence until 1**
+
+---
+
+### **Aim (1–2 lines)**
+
+To write a Java program to generate the Collatz sequence for a given number until it reaches 1.
+
+---
+
+### **Procedure / Algorithm (10 Steps)**
+
+1. Start the program.
+2. Declare an integer variable `n`.
+3. Read the value of `n` from the user.
+4. Display the entered number.
+5. Check if `n` is not equal to 1.
+6. If `n` is even, divide it by 2.
+7. If `n` is odd, multiply by 3 and add 1.
+8. Print the updated value of `n`.
+9. Repeat steps 5–8 until `n` becomes 1.
+10. Stop the program.
+
+---
+
+### **Program Code**
+
+#### **(i) Java Program without using OOPS concept**
+
+```java
+import java.util.Scanner;
+
+public class CollatzSequence {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int n = sc.nextInt();
+
+        System.out.println("Collatz Sequence:");
+        while (n != 1) {
+            System.out.print(n + " ");
+
+            if (n % 2 == 0) {
+                n = n / 2;
+            } else {
+                n = 3 * n + 1;
+            }
+        }
+        System.out.print(n);
+    }
+}
+```
+
+---
+
+#### **(ii) Java Program using OOPS concept**
+
+```java
+class Collatz {
+
+    void generate(int n) {
+        System.out.println("Collatz Sequence:");
+        while (n != 1) {
+            System.out.print(n + " ");
+            if (n % 2 == 0)
+                n = n / 2;
+            else
+                n = 3 * n + 1;
+        }
+        System.out.print(n);
+    }
+
+    public static void main(String[] args) {
+        Collatz obj = new Collatz();
+        obj.generate(7);
+    }
+}
+```
+
+---
+
+If you say **“Yes”** again 👉
+I’ll continue with **Practical – 16** in the **same clean exam-friendly style** 📚✅

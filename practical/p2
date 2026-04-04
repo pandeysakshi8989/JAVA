@@ -1,0 +1,77 @@
+/*
+Practical – 2
+Program Title
+
+Mango Tree Identification
+
+Aim (1–2 lines)
+
+To write a Java program to check whether a given tree number is a mango tree in a garden layout.
+
+Procedure / Algorithm (10 Steps)
+
+Start the program.
+
+Declare integer variables for number of rows, number of columns, and tree number.
+
+Read the number of rows from the user.
+
+Read the number of columns from the user.
+
+Read the tree number to be checked.
+
+Check whether the tree number lies in the first row.
+
+Check whether the tree number lies in the first column.
+
+Check whether the tree number lies in the last column.
+
+If any of the above conditions is true, display “Mango Tree”.
+
+Otherwise, display “Not a Mango Tree” and stop the program.
+
+*/
+
+/*
+import java.util.Scanner;
+
+public class MangoTree {
+    public static void main(String[] args) {
+        int rows, cols, tree;
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter number of rows: ");
+        rows = sc.nextInt();
+
+        System.out.print("Enter number of columns: ");
+        cols = sc.nextInt();
+
+        System.out.print("Enter tree number: ");
+        tree = sc.nextInt();
+
+        if (tree <= cols || tree % cols == 1 || tree % cols == 0) {
+            System.out.println("Mango Tree");
+        } else {
+            System.out.println("Not a Mango Tree");
+        }
+    }
+}
+*/
+
+/*
+class MangoTreeCheck {
+
+    void checkTree(int rows, int cols, int tree) {
+        if (tree <= cols || tree % cols == 1 || tree % cols == 0) {
+            System.out.println("Mango Tree");
+        } else {
+            System.out.println("Not a Mango Tree");
+        }
+    }
+
+    public static void main(String[] args) {
+        MangoTreeCheck obj = new MangoTreeCheck();
+        obj.checkTree(5, 5, 7);
+    }
+}
+*/

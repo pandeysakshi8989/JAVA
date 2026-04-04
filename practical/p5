@@ -1,0 +1,90 @@
+Perfect 👍
+Continuing with **Practical – 5** in the same **lab-ready format**.
+
+---
+
+## **Practical – 5**
+
+### **Program Title**
+
+**Count Vowels in a String**
+
+---
+
+### **Aim (1–2 lines)**
+
+To write a Java program to count the number of vowels present in a given string.
+
+---
+
+### **Procedure / Algorithm (10 Steps)**
+
+1. Start the program.
+2. Declare a string variable `str` to store input.
+3. Declare an integer variable `count` and initialize it to 0.
+4. Read the string from the user.
+5. Convert the string to lowercase to handle both cases.
+6. Initialize a loop to traverse each character of the string.
+7. Inside the loop, check if the character is a vowel (`a, e, i, o, u`).
+8. If it is a vowel, increment `count` by 1.
+9. After the loop ends, print the total vowel count.
+10. Stop the program.
+
+---
+
+### **Program Code**
+
+#### **(i) Java Program without using OOPS concept**
+
+```java id="n5xq2k"
+import java.util.Scanner;
+
+public class VowelCount {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a string: ");
+        String str = sc.nextLine().toLowerCase();
+        int count = 0;
+
+        for (int i = 0; i < str.length(); i++) {
+            char ch = str.charAt(i);
+            if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') {
+                count++;
+            }
+        }
+
+        System.out.println("Number of vowels: " + count);
+    }
+}
+```
+
+---
+
+#### **(ii) Java Program using OOPS concept**
+
+```java id="qxk3gh"
+class VowelCounter {
+
+    void countVowels(String str) {
+        str = str.toLowerCase();
+        int count = 0;
+        for (int i = 0; i < str.length(); i++) {
+            char ch = str.charAt(i);
+            if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') {
+                count++;
+            }
+        }
+        System.out.println("Number of vowels: " + count);
+    }
+
+    public static void main(String[] args) {
+        VowelCounter obj = new VowelCounter();
+        obj.countVowels("Java Programming");
+    }
+}
+```
+
+---
+
+Say **“Next”**
+➡️ We’ll continue with **Practical – 6 (Reverse a number)** in the **same format**.

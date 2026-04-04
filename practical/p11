@@ -1,0 +1,83 @@
+Perfect 👍
+Continuing with **Practical – 11** in the **same neat lab-record format**.
+
+---
+
+## **Practical – 11**
+
+### **Program Title**
+
+**Print the Given Number Pattern (0 2 8 14 24 …)**
+
+---
+
+### **Aim (1–2 lines)**
+
+To write a Java program to print a specific number pattern:
+**0 2 8 14 24 …**
+
+---
+
+### **Procedure / Algorithm (10 Steps)**
+
+1. Start the program.
+2. Declare an integer variable `n` to store the number of terms.
+3. Declare an integer variable `value` and initialize it to 0.
+4. Read the value of `n` from the user.
+5. Initialize a loop from `i = 1` to `n`.
+6. Print the current value of `value`.
+7. Calculate the next value using the formula `value = value + (i * 2)`.
+8. Increment the loop counter.
+9. Repeat steps 6 to 8 until all terms are printed.
+10. Stop the program.
+
+---
+
+### **Program Code**
+
+#### **(i) Java Program without using OOPS concept**
+
+```java id="m4kz8e"
+import java.util.Scanner;
+
+public class NumberPattern {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter number of terms: ");
+        int n = sc.nextInt();
+
+        int value = 0;
+        for (int i = 1; i <= n; i++) {
+            System.out.print(value + " ");
+            value = value + (i * 2);
+        }
+    }
+}
+```
+
+---
+
+#### **(ii) Java Program using OOPS concept**
+
+```java id="zv5g4u"
+class PatternNumber {
+
+    void printPattern(int n) {
+        int value = 0;
+        for (int i = 1; i <= n; i++) {
+            System.out.print(value + " ");
+            value = value + (i * 2);
+        }
+    }
+
+    public static void main(String[] args) {
+        PatternNumber obj = new PatternNumber();
+        obj.printPattern(6);
+    }
+}
+```
+
+---
+
+Say **“Next”**
+➡️ I’ll continue with **Practical – 12 (Print all prime numbers from 1 to n)** in the **same format** 📘✅

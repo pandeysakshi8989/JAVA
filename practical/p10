@@ -1,0 +1,104 @@
+Awesome 👍
+Continuing with **Practical – 10**, same **lab-record style**.
+
+---
+
+## **Practical – 10**
+
+### **Program Title**
+
+**Check Whether Two Arrays Are Same**
+
+---
+
+### **Aim (1–2 lines)**
+
+To write a Java program to check whether two arrays are equal (same elements in the same order).
+
+---
+
+### **Procedure / Algorithm (10 Steps)**
+
+1. Start the program.
+2. Declare two integer arrays `arr1` and `arr2`.
+3. Initialize both arrays with values.
+4. Check whether the lengths of both arrays are equal.
+5. If lengths are not equal, display “Arrays are not same”.
+6. If lengths are equal, compare elements one by one.
+7. Use a loop to traverse both arrays.
+8. If any corresponding elements differ, mark arrays as not same.
+9. If all elements match, display “Arrays are same”.
+10. Stop the program.
+
+---
+
+### **Program Code**
+
+#### **(i) Java Program without using OOPS concept**
+
+```java
+public class ArrayComparison {
+    public static void main(String[] args) {
+        int[] arr1 = {1, 2, 3, 4};
+        int[] arr2 = {1, 2, 3, 4};
+        boolean same = true;
+
+        if (arr1.length != arr2.length) {
+            same = false;
+        } else {
+            for (int i = 0; i < arr1.length; i++) {
+                if (arr1[i] != arr2[i]) {
+                    same = false;
+                    break;
+                }
+            }
+        }
+
+        if (same) {
+            System.out.println("Arrays are same");
+        } else {
+            System.out.println("Arrays are not same");
+        }
+    }
+}
+```
+
+---
+
+#### **(ii) Java Program using OOPS concept**
+
+```java
+class ArrayEqualCheck {
+
+    void checkEqual(int[] a, int[] b) {
+        boolean same = true;
+
+        if (a.length != b.length) {
+            same = false;
+        } else {
+            for (int i = 0; i < a.length; i++) {
+                if (a[i] != b[i]) {
+                    same = false;
+                    break;
+                }
+            }
+        }
+
+        if (same) {
+            System.out.println("Arrays are same");
+        } else {
+            System.out.println("Arrays are not same");
+        }
+    }
+
+    public static void main(String[] args) {
+        ArrayEqualCheck obj = new ArrayEqualCheck();
+        obj.checkEqual(new int[]{1, 2, 3}, new int[]{1, 2, 3});
+    }
+}
+```
+
+---
+
+Say **“Next”**
+➡️ I’ll continue with **Practical – 11 (Specific number pattern: 0 2 8 14 24 …)** in the **same format** 📘✨

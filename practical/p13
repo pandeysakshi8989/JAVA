@@ -1,0 +1,103 @@
+Great 👍
+Continuing with **Practical – 13**, same **clean lab-record style**.
+
+---
+
+## **Practical – 13**
+
+### **Program Title**
+
+**Find Sum of Even and Odd Numbers in an Array**
+
+---
+
+### **Aim (1–2 lines)**
+
+To write a Java program to find and display the sum of even and odd elements present in an array.
+
+---
+
+### **Procedure / Algorithm (10 Steps)**
+
+1. Start the program.
+2. Declare an integer array `arr`.
+3. Declare integer variables `evenSum` and `oddSum` and initialize them to 0.
+4. Read the size of the array from the user.
+5. Read array elements from the user.
+6. Traverse the array using a loop.
+7. Check whether the current element is even or odd.
+8. If even, add it to `evenSum`.
+9. If odd, add it to `oddSum`.
+10. Display the sum of even and odd elements and stop the program.
+
+---
+
+### **Program Code**
+
+#### **(i) Java Program without using OOPS concept**
+
+```java id="8qv9ah"
+import java.util.Scanner;
+
+public class SumEvenOdd {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter array size: ");
+        int n = sc.nextInt();
+
+        int[] arr = new int[n];
+        int evenSum = 0, oddSum = 0;
+
+        System.out.println("Enter array elements:");
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+
+        for (int i = 0; i < n; i++) {
+            if (arr[i] % 2 == 0) {
+                evenSum += arr[i];
+            } else {
+                oddSum += arr[i];
+            }
+        }
+
+        System.out.println("Sum of Even Numbers = " + evenSum);
+        System.out.println("Sum of Odd Numbers = " + oddSum);
+    }
+}
+```
+
+---
+
+#### **(ii) Java Program using OOPS concept**
+
+```java id="xw7tkl"
+class EvenOddSum {
+
+    void calculateSum(int[] arr) {
+        int evenSum = 0, oddSum = 0;
+
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i] % 2 == 0) {
+                evenSum += arr[i];
+            } else {
+                oddSum += arr[i];
+            }
+        }
+
+        System.out.println("Sum of Even Numbers = " + evenSum);
+        System.out.println("Sum of Odd Numbers = " + oddSum);
+    }
+
+    public static void main(String[] args) {
+        EvenOddSum obj = new EvenOddSum();
+        obj.calculateSum(new int[]{1, 2, 3, 4, 5});
+    }
+}
+```
+
+---
+
+Say **“Next”**
+➡️ I’ll continue with **Practical – 14 (Calculate profit on Saturday)** in the **same format** 📘✅

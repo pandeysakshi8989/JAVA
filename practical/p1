@@ -1,0 +1,77 @@
+/*
+Practical – 1
+Program Title
+
+Fibonacci Series Generation
+
+Aim (1–2 lines)
+
+To write a Java program to generate and print the Fibonacci series up to a given number of terms.
+
+Procedure / Algorithm (10 Steps)
+
+Start the program.
+
+Declare integer variables n, a, b, and c.
+
+Initialize the first Fibonacci number a as 0.
+
+Initialize the second Fibonacci number b as 1.
+
+Read the number of terms n from the user.
+
+Display the first two Fibonacci numbers.
+
+Initialize a loop from i = 3 to n.
+
+Inside the loop, calculate the next term using c = a + b.
+
+Print the value of c and update a = b and b = c.
+
+Stop the program.
+
+*/
+
+/*
+import java.util.Scanner;
+
+public class Fibonacci {
+    public static void main(String[] args) {
+        int n, a = 0, b = 1, c;
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter number of terms: ");
+        n = sc.nextInt();
+
+        System.out.print(a + " " + b);
+        for (int i = 3; i <= n; i++) {
+            c = a + b;
+            System.out.print(" " + c);
+            a = b;
+            b = c;
+        }
+    }
+}
+*/
+
+/*
+class FibonacciSeries {
+
+    void generate(int n) {
+        int a = 0, b = 1, c;
+        System.out.print(a + " " + b);
+
+        for (int i = 3; i <= n; i++) {
+            c = a + b;
+            System.out.print(" " + c);
+            a = b;
+            b = c;
+        }
+    }
+
+    public static void main(String[] args) {
+        FibonacciSeries obj = new FibonacciSeries();
+        obj.generate(10);
+    }
+}
+/*

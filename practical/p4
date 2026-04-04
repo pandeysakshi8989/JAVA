@@ -1,0 +1,76 @@
+/*
+Practical – 4
+Program Title
+
+Find Number of Days in a Given Month
+
+Aim (1–2 lines)
+
+To write a Java program to find and display the number of days in a given month.
+
+Procedure / Algorithm (10 Steps)
+
+Start the program.
+
+Declare an integer variable month.
+
+Read the month number from the user.
+
+Check whether the entered month is February.
+
+If month is February, display “28 Days”.
+
+Check whether the month is April, June, September, or November.
+
+If true, display “30 Days”.
+
+Check whether the month is any other valid month.
+
+Display “31 Days” for remaining months.
+
+Stop the program.
+*/
+
+/*
+
+import java.util.Scanner;
+
+public class DaysInMonth {
+    public static void main(String[] args) {
+        int month;
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter month number: ");
+        month = sc.nextInt();
+
+        if (month == 2) {
+            System.out.println("28 Days");
+        } else if (month == 4 || month == 6 || month == 9 || month == 11) {
+            System.out.println("30 Days");
+        } else {
+            System.out.println("31 Days");
+        }
+    }
+}
+
+*/
+
+/*
+class MonthDays {
+
+    void displayDays(int month) {
+        if (month == 2) {
+            System.out.println("28 Days");
+        } else if (month == 4 || month == 6 || month == 9 || month == 11) {
+            System.out.println("30 Days");
+        } else {
+            System.out.println("31 Days");
+        }
+    }
+
+    public static void main(String[] args) {
+        MonthDays obj = new MonthDays();
+        obj.displayDays(6);
+    }
+}
+*/
